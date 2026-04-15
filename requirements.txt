@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+simple-lama-inpainting
+segment-anything
+realesrgan
+opencv-python-headless
+Pillow
+numpy<2.0.0
+torch
+torchvision
